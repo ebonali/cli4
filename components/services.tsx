@@ -1,6 +1,6 @@
 'use client'
 
-import { Truck, Home, Package, Globe } from 'lucide-react'
+import { Truck, Home, Globe, Clock } from 'lucide-react'
 import { motion } from 'framer-motion'
 import ScrollReveal from './scroll-reveal'
 
@@ -25,9 +25,9 @@ export default function Services() {
       color: 'bg-primary/15 text-primary',
     },
     {
-      icon: <Package className="w-6 h-6 md:w-8 md:h-8" />,
-      title: 'Packing & Unpacking',
-      description: 'Careful packing and unpacking services.',
+      icon: <Clock className="w-6 h-6 md:w-8 md:h-8" />,
+      title: 'Same-Day Moves',
+      description: 'Need to move now? We offer rapid, same-day relocation services across West Palm Beach.',
       color: 'bg-green-500/15 text-green-600',
     },
   ]
