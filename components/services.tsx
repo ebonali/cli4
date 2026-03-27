@@ -1,6 +1,6 @@
 'use client'
 
-import { Truck, Package, Globe, Building2 } from 'lucide-react'
+import { Truck, Home, Package, Globe } from 'lucide-react'
 import { motion } from 'framer-motion'
 import ScrollReveal from './scroll-reveal'
 
@@ -19,9 +19,9 @@ export default function Services() {
       color: 'bg-indigo-500/15 text-indigo-600',
     },
     {
-      icon: <Building2 className="w-6 h-6 md:w-8 md:h-8" />,
-      title: 'Commercial Relocation',
-      description: 'Relocating your business? We minimize downtime and keep your team moving forward.',
+      icon: <Home className="w-6 h-6 md:w-8 md:h-8" />,
+      title: 'Residential Moving',
+      description: 'Safe, reliable, and stress-free moves.',
       color: 'bg-primary/15 text-primary',
     },
     {

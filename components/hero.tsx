@@ -35,15 +35,15 @@ export default function Hero() {
             <ScrollReveal direction="left" delay={0.1}>
               <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-accent-blue/20 text-gray-900 text-sm font-bold mb-6 border border-accent-blue/20">
                 <Star className="w-4 h-4 fill-accent-blue text-accent-blue" />
-                <span>Built for Business • Professional Moving</span>
+                <span>Top Rated Interstate Moving Expert</span>
               </div>
 
               <h1 className="text-4xl md:text-5xl lg:text-7xl font-black leading-[1.1] mb-6 tracking-tight">
-                Commercial & Office <span className="text-primary-foreground bg-accent-blue px-3 rounded-lg whitespace-nowrap">Relocation</span>
+                Long-Distance <span className="text-primary-foreground bg-accent-blue px-3 rounded-lg whitespace-nowrap">Moves</span>
               </h1>
 
               <p className="text-lg md:text-xl text-gray-600 mb-8 font-medium leading-relaxed max-w-xl">
-                Relocating your business? We minimize downtime and keep your team moving forward with absolute precision. Our professional crews handle every detail to ensure a seamless transition for your company.
+                Crossing state lines? We cover FL, GA, AL, SC, TN and beyond. Safe, reliable, and stress-free state-to-state moving. Our professional crews handle every detail to ensure your belongings arrive safely.
               </p>
 
               <div className="flex flex-col sm:flex-row gap-4 mb-10">
